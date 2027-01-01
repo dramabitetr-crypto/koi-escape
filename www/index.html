@@ -10,7 +10,7 @@
           --ana: #ff7a45; --koyu: #0b3d44; --krem: #fff6e8; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
   html, body { margin: 0; height: 100%; overflow: hidden; background: #0d4a52; font-family: "Trebuchet MS", "Segoe UI", Roboto, system-ui, sans-serif; color: var(--krem); touch-action: manipulation; }
-  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  canvas#c { position: fixed; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; display: block; }
   .ikon { width: 22px; height: 22px; display: inline-block; vertical-align: middle; }
   button { font-family: inherit; border: 0; cursor: pointer; color: inherit; }
   .btn { background: linear-gradient(#ff9a5c, #f0642e); color: #fff; font-weight: 800; font-size: 20px; padding: 14px 30px; border-radius: 18px;
@@ -41,7 +41,7 @@
   .para { display: inline-flex; align-items: center; gap: 5px; background: rgba(4,40,45,.55); padding: 6px 12px 6px 8px; border-radius: 14px; font-weight: 800; font-size: 17px; }
   .para .ikon { width: 22px; height: 22px; }
 
-  .ekran { position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; z-index: 5; }
+  .ekran { position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: none; flex-direction: column; align-items: center; z-index: 5; }
   .ekran.acik { display: flex; }
   #ana { padding-bottom: calc(var(--reklam) + var(--alt)); justify-content: center; gap: 18px; background: radial-gradient(ellipse at 50% 35%, rgba(255,255,255,.08), rgba(0,0,0,.25)); }
   #ana .ustsag { position: absolute; top: calc(var(--ust) + 12px); right: 12px; display: flex; gap: 10px; align-items: center; }
@@ -54,7 +54,7 @@
   #oynaBtn small { display: block; font-size: 14px; opacity: .9; font-weight: 700; }
   #ana .satir { display: flex; gap: 14px; }
 
-  .ortu { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(2,22,26,.6); z-index: 10; padding: 20px 20px calc(var(--reklam) + var(--alt) + 20px); }
+  .ortu { position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: none; align-items: center; justify-content: center; background: rgba(2,22,26,.6); z-index: 10; padding: 20px 20px calc(var(--reklam) + var(--alt) + 20px); }
   .ortu.acik { display: flex; animation: belir .25s; }
   @keyframes belir { from { opacity: 0; } }
   .kart { background: linear-gradient(#fff8ee, #ffe9cf); color: #3a2a1a; border-radius: 26px; padding: 24px 22px 22px; width: min(340px, 92vw); text-align: center;
@@ -91,7 +91,13 @@
   #bildirim { position: fixed; top: calc(var(--ust) + 70px); left: 50%; transform: translateX(-50%); background: #fff3e0; color: #b8431a; font-weight: 800; padding: 10px 18px;
               border-radius: 14px; z-index: 20; opacity: 0; transition: opacity .25s; pointer-events: none; }
   .zor { display: inline-block; vertical-align: middle; margin-left: 6px; background: #d62839; color: #fff; font-size: 12px; font-weight: 900; letter-spacing: .5px; border-radius: 8px; padding: 2px 7px; text-shadow: none; }
+  /* Çok eski telefonlar (Chrome 84 öncesi): kutular arası boşluk */
+  .bosluksuz #ana > * + * { margin-top: 18px; } .bosluksuz #ana .ustsag { margin-top: 0; } .bosluksuz .ustsag > * + *, .bosluksuz #hud > * + * { margin-left: 10px; }
+  .bosluksuz #altbar > * + * { margin-left: 16px; } .bosluksuz .para > * + *, .bosluksuz .kazanc > * + *, .bosluksuz .yildizlar > * + * { margin-left: 5px; } .bosluksuz .rozet > * + * { margin-left: 2px; }
+  .bosluksuz .ust > * + *, .bosluksuz .satir > * + *, .bosluksuz .du-satir > * + * { margin-left: 12px; } .bosluksuz #canlar > * + * { margin-left: 3px; } .bosluksuz .kelime { margin: 3px; }
 </style>
+<script>/* Çok eski telefonlarda (Chrome 84 öncesi) kutular arası boşluk çalışmaz; varsa "bosluksuz" sınıfı devreye girer */
+(function(){var d=document.createElement("div");d.style.cssText="display:flex;flex-direction:column;row-gap:1px;position:absolute";d.appendChild(document.createElement("i"));d.appendChild(document.createElement("i"));document.documentElement.appendChild(d);if(d.scrollHeight!==1)document.documentElement.classList.add("bosluksuz");d.parentNode.removeChild(d);})();</script>
 </head>
 <body>
 <canvas id="c"></canvas>
