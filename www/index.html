@@ -457,7 +457,8 @@ function bolumBaslat(n) {
   bolum = bolumUret(n);
   const cinsler = acikCinsler(), r = rng(n * 31 + 5);
   baliklar = bolum.baliklar.map((b, i) => ({ ...b, cins: cinsler[Math.floor(r() * cinsler.length)], tohum: Math.floor(r() * 1000), durum: "dur", ofset: 0, hiz: 0, zaman: 0, sars: 0, gitti: false, giris: i * .025 }));
-  enCokCan = zorBolum(n) ? 2 : 3; canlar = enCokCan; bitti = false;   // zor bölümde 2 can hamle = 0; ipucuBalik = null; dalgalar = []; parcaciklar = [];
+  enCokCan = zorBolum(n) ? 2 : 3;   // zor bölümde 2 can
+  canlar = enCokCan; bitti = false; hamle = 0; ipucuBalik = null; dalgalar = []; parcaciklar = [];
   oyunda = true; yerlesim(); nilufurUret(); hudGuncelle();
   const ipucuMetinleri = { 1: T("tut1"), 2: T("tut2"), 3: T("tut3") };
   metinGoster(ipucuMetinleri[n] || "", n <= 3 ? 999 : 0);
