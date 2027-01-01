@@ -1,0 +1,27 @@
+cihaz sdk_gphone64_x86_64 14 Physical size: 1080x2340
+sürüm versionName=1.9 izinler ["android.permission.INTERNET","android.permission.VIBRATE","com.google.android.gms.permission.AD_ID"]
+Starting: Intent { cmp=tv.dukkan.koiescape/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.koiescape/.MainActivity TotalTime: 7899 WaitTime: 7924 Complete 
+web alanı [0,136,1080,2274] ekran [393,778,2.75,"en","Chrome/113.0.5672.136"]
+banner yüksekliği 61px reklamın altında kalan düğme [] ödüllü hazır false
+deneme 1 bekleme 900 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",55217],["touchend","devamBtn",55226],["click","devamBtn",55328]]]
+deneme 2 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",205820],["touchend","devamBtn",205915],["click","devamBtn",206206]]]
+deneme 3 bekleme 900 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",361938],["touchend","devamBtn",361938],["click","devamBtn",361999]]]
+deneme 4 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",528218],["touchend","devamBtn",528218],["click","devamBtn",528426]]]
+deneme 5 bekleme 900 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",674637],["touchend","devamBtn",674651],["click","devamBtn",674816]]]
+deneme 6 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",827739],["touchend","devamBtn",827739],["click","devamBtn",827890]]]
+çökme 0 ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)
+konsol ["Capacitor/Console: File:  - Line 323 - Msg: {\"code\":0,\"message\":\"Internal error.\"}"]
+reklam hatası ["01-01 18:17:52.167  3379  3379 I Ads     : Ad failed to load : 0"]
+süre 982011
