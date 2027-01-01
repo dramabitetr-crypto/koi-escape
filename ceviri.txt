@@ -1,0 +1,209 @@
+=== LANGUAGE: tr-TR ===
+[App name]
+Koi Escape: Balık Bulmacası
+
+[Short description]
+Koi balıklarını sırayla kurtar! 12 koi cinsi toplanan sakin bir bulmaca.
+
+[Full description]
+Koi göletine hoş geldin! Her balık yüzüp gitmek istiyor ama gölet çok kalabalık.
+
+Bir koiye dokun, baktığı yöne doğru yüzsün. Yolunda başka bir balık varsa çarpışırlar ve bir kalp kaybedersin. Doğru sırayı bul, bütün koileri kurtar ve göleti boşalt.
+
+NEDEN SEVECEKSİN
+• Öğrenmesi kolay, ustalaşması düşündürücü: tek dokunuşla oynanır
+• Küçük göletlerden kalabalık göllere büyüyen sınırsız bölüm
+• Her bölümün çözümü var
+• 12 gerçek koi cinsini topla: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi ve dahası
+• Sakin su, nilüferler ve yumuşak sesler: zihnin için dinlendirici bir mola
+• Her bölümden sonra zorunlu reklam yok
+• İnternetsiz oynanır
+• Türkçe ve 7 dil daha
+
+NASIL OYNANIR
+1. Her koinin hangi yöne baktığına bak.
+2. Kenara kadar yolu açık olan bir koiye dokun.
+3. Kalplerin bitmeden hepsini kurtar.
+Takıldın mı? İpucu kullan, yüzebilecek bir koi göstersin.
+
+Derin bir nefes al, hamlelerini planla ve bütün koileri özgür bırak!
+
+=== LANGUAGE: es-419 ===
+[App name]
+Koi Escape: puzzle de peces
+
+[Short description]
+¡Libera a los koi uno por uno! Un puzzle tranquilo con 12 especies de koi.
+
+[Full description]
+¡Bienvenido al estanque de koi! Todos los peces quieren salir nadando, pero el estanque está lleno.
+
+Toca un koi y nadará en línea recta. Si otro pez está en el camino, chocan y pierdes un corazón. Encuentra el orden correcto y libera a todos los koi.
+
+POR QUÉ TE VA A GUSTAR
+• Fácil de aprender y con mucho que pensar: se juega con un solo toque
+• Niveles ilimitados, de estanques pequeños a grandes lagos llenos de peces
+• Todos los niveles tienen solución
+• Colecciona 12 variedades reales de koi: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi y más
+• Agua tranquila, nenúfares y sonidos suaves: un descanso para tu mente
+• Sin anuncios obligatorios después de cada nivel
+• Funciona sin internet
+• Disponible en español y 7 idiomas más
+
+CÓMO JUGAR
+1. Mira hacia dónde apunta cada koi.
+2. Toca un koi que tenga el camino libre hasta el borde.
+3. Libéralos a todos antes de quedarte sin corazones.
+¿Te atascaste? Usa una pista para encontrar un koi que pueda nadar.
+
+¡Respira hondo, planea tus movimientos y libera a todos los koi!
+
+=== LANGUAGE: pt-BR ===
+[App name]
+Koi Escape: puzzle de peixes
+
+[Short description]
+Liberte as carpas koi uma a uma! Um puzzle calmo com 12 espécies de koi.
+
+[Full description]
+Bem-vindo ao lago das carpas koi! Todos os peixes querem sair nadando, mas o lago está cheio.
+
+Toque em uma koi e ela nada em linha reta. Se houver outro peixe no caminho, eles batem e você perde um coração. Descubra a ordem certa e liberte todas as koi.
+
+POR QUE VOCÊ VAI GOSTAR
+• Fácil de aprender e cheio de desafio: basta um toque para jogar
+• Fases ilimitadas, de laguinhos pequenos a grandes lagos lotados
+• Todas as fases têm solução
+• Colecione 12 variedades reais de koi: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi e outras
+• Água calma, vitórias-régias e sons suaves: uma pausa relaxante para a mente
+• Sem anúncios obrigatórios depois de cada fase
+• Funciona sem internet
+• Disponível em português e mais 7 idiomas
+
+COMO JOGAR
+1. Veja para onde cada koi está virada.
+2. Toque em uma koi com o caminho livre até a borda.
+3. Liberte todas antes que os corações acabem.
+Travou? Use uma dica para achar uma koi que pode nadar.
+
+Respire fundo, planeje suas jogadas e liberte todas as koi!
+
+=== LANGUAGE: de-DE ===
+[App name]
+Koi Escape: Fisch-Puzzle
+
+[Short description]
+Befreie die Koi einen nach dem anderen! Ruhiges Puzzle mit 12 Koi-Arten.
+
+[Full description]
+Willkommen am Koi-Teich! Jeder Fisch möchte hinausschwimmen, aber der Teich ist voll.
+
+Tippe auf einen Koi und er schwimmt geradeaus. Ist ein anderer Fisch im Weg, stoßen sie zusammen und du verlierst ein Herz. Finde die richtige Reihenfolge und befreie alle Koi.
+
+DARUM WIRST DU ES MÖGEN
+• Leicht zu lernen, überraschend knifflig: Gespielt wird mit einem Tippen
+• Unbegrenzt viele Level, vom kleinen Teich bis zum großen, vollen See
+• Jedes Level ist lösbar
+• Sammle 12 echte Koi-Arten: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi und mehr
+• Ruhiges Wasser, Seerosen und sanfte Klänge: eine entspannte Pause für den Kopf
+• Keine Zwangswerbung nach jedem Level
+• Ohne Internet spielbar
+• Auf Deutsch und in 7 weiteren Sprachen
+
+SO WIRD GESPIELT
+1. Schau, in welche Richtung jeder Koi blickt.
+2. Tippe auf einen Koi, dessen Weg zum Rand frei ist.
+3. Befreie alle, bevor dir die Herzen ausgehen.
+Festgefahren? Ein Tipp zeigt dir einen Koi, der schwimmen kann.
+
+Atme tief durch, plane deine Züge und befreie alle Koi!
+
+=== LANGUAGE: fr-FR ===
+[App name]
+Koi Escape : puzzle poissons
+
+[Short description]
+Libérez les koïs un par un ! Un puzzle paisible avec 12 variétés de koïs.
+
+[Full description]
+Bienvenue au bassin des koïs ! Chaque poisson veut s'en aller à la nage, mais le bassin est bondé.
+
+Touchez un koï et il nage tout droit. Si un autre poisson est sur son chemin, ils se cognent et vous perdez un cœur. Trouvez le bon ordre et libérez tous les koïs.
+
+POURQUOI VOUS ALLEZ AIMER
+• Facile à apprendre, étonnamment riche : tout se joue d'une seule touche
+• Niveaux illimités, du petit bassin au grand lac rempli de poissons
+• Chaque niveau a une solution
+• Collectionnez 12 vraies variétés de koïs : Kohaku, Tancho, Ogon, Sanke, Showa, Asagi et d'autres
+• Eau calme, nénuphars et sons doux : une pause reposante pour l'esprit
+• Pas de publicité imposée après chaque niveau
+• Jouable sans internet
+• Disponible en français et dans 7 autres langues
+
+COMMENT JOUER
+1. Regardez dans quelle direction va chaque koï.
+2. Touchez un koï dont le chemin est libre jusqu'au bord.
+3. Libérez-les tous avant de perdre tous vos cœurs.
+Bloqué ? Un indice vous montre un koï qui peut nager.
+
+Respirez, préparez vos coups et libérez tous les koïs !
+
+=== LANGUAGE: id ===
+[App name]
+Koi Escape: Puzzle Ikan
+
+[Short description]
+Bebaskan ikan koi satu per satu! Puzzle santai dengan 12 jenis koi.
+
+[Full description]
+Selamat datang di kolam koi! Semua ikan ingin berenang keluar, tetapi kolamnya penuh.
+
+Ketuk seekor koi dan ia akan berenang lurus ke depan. Jika ada ikan lain di jalurnya, mereka bertabrakan dan kamu kehilangan satu hati. Temukan urutan yang tepat dan bebaskan semua koi.
+
+KENAPA KAMU AKAN SUKA
+• Mudah dipelajari, tetap menantang: cukup satu ketukan
+• Level tanpa batas, dari kolam kecil sampai danau besar yang ramai
+• Setiap level pasti bisa diselesaikan
+• Kumpulkan 12 jenis koi asli: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi, dan lainnya
+• Air tenang, teratai, dan suara lembut: istirahat santai untuk pikiranmu
+• Tidak ada iklan wajib setelah setiap level
+• Bisa dimainkan tanpa internet
+• Tersedia dalam bahasa Indonesia dan 7 bahasa lain
+
+CARA BERMAIN
+1. Lihat ke arah mana setiap koi menghadap.
+2. Ketuk koi yang jalurnya kosong sampai ke tepi.
+3. Bebaskan semuanya sebelum hatimu habis.
+Buntu? Pakai petunjuk untuk menemukan koi yang bisa berenang.
+
+Tarik napas, rencanakan langkahmu, dan bebaskan semua koi!
+
+=== LANGUAGE: it-IT ===
+[App name]
+Koi Escape: puzzle di pesci
+
+[Short description]
+Libera le koi una alla volta! Un puzzle rilassante con 12 varietà di koi.
+
+[Full description]
+Benvenuto nel laghetto delle koi! Tutti i pesci vogliono nuotare via, ma il laghetto è affollato.
+
+Tocca una koi e nuoterà dritta davanti a sé. Se c'è un altro pesce sulla strada, si scontrano e perdi un cuore. Trova l'ordine giusto e libera tutte le koi.
+
+PERCHÉ TI PIACERÀ
+• Facile da imparare, sorprendentemente profondo: si gioca con un tocco
+• Livelli illimitati, dai piccoli laghetti ai grandi laghi affollati
+• Ogni livello ha una soluzione
+• Colleziona 12 vere varietà di koi: Kohaku, Tancho, Ogon, Sanke, Showa, Asagi e altre
+• Acqua calma, ninfee e suoni delicati: una pausa rilassante per la mente
+• Nessuna pubblicità obbligatoria dopo ogni livello
+• Si gioca senza internet
+• Disponibile in italiano e in altre 7 lingue
+
+COME SI GIOCA
+1. Guarda in che direzione è rivolta ogni koi.
+2. Tocca una koi che ha la strada libera fino al bordo.
+3. Liberale tutte prima di finire i cuori.
+Sei bloccato? Usa un suggerimento per trovare una koi che può nuotare.
+
+Fai un bel respiro, pianifica le mosse e libera tutte le koi!
