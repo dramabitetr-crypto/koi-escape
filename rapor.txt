@@ -1,0 +1,27 @@
+cihaz sdk_gphone_x86_64 11 Physical size: 1080x2340
+sürüm versionName=1.9 izinler ["android.permission.INTERNET","android.permission.VIBRATE","com.google.android.gms.permission.AD_ID"]
+Starting: Intent { cmp=tv.dukkan.koiescape/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.koiescape/.MainActivity TotalTime: 2163 WaitTime: 2165 Complete 
+web alanı [0,145,1080,2208] ekran [393,751,2.75,"en","Chrome/83.0.4103.106"]
+banner yüksekliği 61px reklamın altında kalan düğme [] ödüllü hazır true
+deneme 1 bekleme 900 önce [true,"+1 heart (watch video)","matrix(1.00198, 0, 0, 1.00198, 0, 0)"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,true,[["touchstart","devamBtn",44819],["touchend","devamBtn",44828],["click","devamBtn",45095]]]
+deneme 2 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",184560],["touchend","devamBtn",184561],["click","devamBtn",184562]]]
+deneme 3 bekleme 900 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",322307],["touchend","devamBtn",322307],["click","devamBtn",322310]]]
+deneme 4 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,true,[["touchstart","devamBtn",460294],["touchend","devamBtn",460379],["click","devamBtn",460481]]]
+deneme 5 bekleme 900 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",596892],["touchend","devamBtn",596892],["click","devamBtn",596901]]]
+deneme 6 bekleme 2500 önce [true,"+1 heart (watch video)","none"] açıldı true
+ödüllü kapandı 10
+sonuç [1,true,0,false,[["touchstart","devamBtn",734751],["touchend","devamBtn",734752],["click","devamBtn",734850]]]
+çökme 0 0
+konsol ["Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null"]
+reklam hatası []
+süre 873302
